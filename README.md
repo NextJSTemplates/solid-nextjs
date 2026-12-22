@@ -88,6 +88,12 @@ If you like the template, please star this repository to inspire the team to cre
 
 ### Update Log
 
+**22 December 2026**
+
+- Upgraded Next.js to v16.5.3, Framer Motion to v15, TypeScript to v6, and Swiper to v14.5.0.
+- Updated `tsconfig.json` for TypeScript 6 compatibility (`module: "preserve"`, removed `baseUrl` and `esModuleInterop`).
+- Updated devDependencies and `package-lock.json`.
+
 **18 November 2026**
 
 - Upgrade dependencies.
